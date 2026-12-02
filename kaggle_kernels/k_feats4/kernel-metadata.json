@@ -1,0 +1,14 @@
+{
+  "id": "malikhammadfarooq/soil-grain-features4",
+  "title": "soil-grain-features4",
+  "code_file": "feats4.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["soil-grain-size-from-photos"],
+  "kernel_sources": []
+}

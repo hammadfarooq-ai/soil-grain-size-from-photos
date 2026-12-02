@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+pillow
+scikit-image
+matplotlib
+torch
+torchvision
+segment-anything
+kaggle

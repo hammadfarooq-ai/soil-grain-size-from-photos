@@ -1,0 +1,15 @@
+# competition data and derived images/artifacts (not redistributable / large)
+data/
+lb/
+pub/
+out_*/
+*.pkl
+*.log
+pipeline/pc/*.jpg
+pipeline/viz/
+pipeline/res/out/
+pipeline/res/log.txt
+early_experiments/nb/*.chunks
+__pycache__/
+*.pyc
+.claude/
